@@ -1,33 +1,56 @@
-# EXP-5
-EXP No. :5 			CHARACTERISTICS M OF LVDT
-AIM:To measure output voltage w.r.t the displacement of the core on the LVDT kit and
-find the graphical relationship between the two.
+# EXP-4
+EXP. NO. 4. 		ZENER DIODE CHARACTERISTICS AND ZENER AS VOLTAGE REGULATOR
 
-APPARATUS: - LVDT kit, Multimeter
+AIM
+. To find the Zener Break down voltage regulation condition.
 
-THEORY: - LVDT is basically a mutual inductance type transformer with variable coupling between the primary and two secondary coils. It is equivalent to E.Pick off in its operation except the reluctance of magnetic path is mostly due to air path. Uniformly wound over a certain length of transducer and two identical secondary coil systematically wound on either side of the primary coils and away from center. The iron rod is free to move inside the coil in either direction from the null point when primary coil is excitedly AC supply the induced emf of secondary are equal to each other with the core lying in null position. The secondary are connected in series with but in phase opposition so that resultant output voltage is zero.Displacement of core in either direction from the null position results in output voltage as read by an AC rms voltmeter and it is observed that there is a residual voltage at the null position. Due to capacitance coupling between primary and secondary and the characteristics of a linear over a limited  displacement.
+APPARATUS:
 
-DIAGRAM:
-![WhatsApp Image 2025-10-22 at 11 59 26_db6244a6](https://github.com/user-attachments/assets/c5ec0b57-8915-4ad8-9323-5c13cd45c0a8)
+S.No	Name of the Apparatus	Range	Quantity
+1	Zener Diode (IN 4735A)		1
+2	Resistors	1KΩ, 10KΩ	1
+3	Regulated Power Supply	(0-30)V DC	1
+4	Bread Board		1
+5	Digital Ammeter	(0-200)mA	1
+6	Digital Voltmeter	(0-20)V DC	1
+7	Connecting Wires	As Required	
 
-PROCEDURE: -
-I. Connect the multimeter at the output of kit..
-2. Set the range to a maximum value of 10 mm.
-3. More the gauge from zero to maximum of 20mm.
-4. Value and note the corresponding values of voltages in the multimeter.
-5. Plot the graph between displacement and voltages on the graph paper.
+CIRCUIT DIAGRAM:
 
+<img width="349" height="216" alt="image" src="https://github.com/user-attachments/assets/942a9ab5-8f4a-41b9-9c60-d619d16a62db" />
 
-OBSERVATION TABLE
-![WhatsApp Image 2025-10-22 at 12 00 40_4f23d13a](https://github.com/user-attachments/assets/7ad5ecb7-5928-43f0-8d7d-9c191e017c68)
-![WhatsApp Image 2025-10-22 at 11 56 49_b6e879ff](https://github.com/user-attachments/assets/87530730-be23-4772-9c2e-15c319a3b30c)
-![WhatsApp Image 2025-10-22 at 11 56 49_07c83314](https://github.com/user-attachments/assets/a5173975-d7c8-453e-9cba-fc9ef6d538c6)
+<img width="347" height="204" alt="image" src="https://github.com/user-attachments/assets/88428c33-8622-4572-851d-790bf57ee9e6" />
 
+THEORY:
+	
+A zener diode is heavily doped p-n junction diode, specially made to operate in the break down region. A p-n junction diode normally does not conduct when reverse biased. But if the reverse bias is increased, at a particular voltage it starts conducting heavily. This voltage is called Break down Voltage. High current through the diode can permanently damage the device To avoid high current, we connect a resistor in series with zener diode. Once the diode starts conducting it maintains almost constant voltage across the terminals what ever may be the current through it, i.e., it has very low dynamic resistance. It is used in voltage regulators.
 
-PRECAUTION: -
-1. The values on the multimeter should be carefully noted.
-2. The core should be set to a maximum value of 20mm.
-3. To get the good performance from the kit, main room temperature.
-4. To check the power supply, it should be 220+!- 10% 50Hz to avoid voltage hazard.
+PROCEDURE:
 
-RESULT: - LVDT was studied well and graph of displacement was linear for a particular range.
+1. Connections are made as per the circuit diagram.
+2. The Regulated power supply voltage is increased in steps.
+3. The voltage across the diode (Vz.) remains almost constant although the current through the diode increases. This voltage serves as reference voltage.
+4. The zener current (lz), and the zener voltage (Vz.) are observed and then noted in the tabular form.
+4. A graph is plotted between zener current (Iz) on y-axis and zener voltage (Vz) on x-axis.
+   
+OBSERVATIONS:
+
+<img width="323" height="235" alt="image" src="https://github.com/user-attachments/assets/2765c4a1-ceea-4499-9dc4-25d3dfc27717" />
+
+<img width="324" height="238" alt="image" src="https://github.com/user-attachments/assets/1ab606c4-f443-4b8b-82b6-fad6320d9481" />
+
+V-I & REGULATION CHARACTERISTICS:
+
+<img width="659" height="222" alt="image" src="https://github.com/user-attachments/assets/fd428262-0460-4750-b161-278fd0cf92ae" />
+
+<img width="658" height="224" alt="image" src="https://github.com/user-attachments/assets/b290c751-f067-46ae-af03-029005f4887d" />
+
+PRECAUTIONS:
+
+1. While doing the experiment do not exceed the ratings of the zener diode. This may lead to damage the diode.
+2. Connect voltmeter and Ammeter in correct polarities as shown in the circuit diagram.
+
+3. Do not switch ON the power supply unless you have checked the circuit connections as per the circuit diagram.
+
+RESULT:
+The Characteristics of Zener Break Diode Voltage Regulation from the Characteristics are Observed.
